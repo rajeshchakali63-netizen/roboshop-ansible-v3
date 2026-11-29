@@ -47,4 +47,9 @@
     dest: /etc/nginx/default.d/roboshop.conf
   notify: restart nginx
 
+- name: restart nginx
+  service:
+    name: nginx
+    state: restarted
+
   
