@@ -3,18 +3,24 @@
 # ansible_user: "{{ vault_ansible_user }}"
 # ansible_password: "{{ vault_ansible_password }}"
 # mysql_root_password: "{{ vault_mysql_root_password}}"
-# rabbitmq_user: "{{ vault_rabbitmq_user }}"
-# rabbitmq_password: "{{ vault_rabbitmq_password }}"
-# shipping_db_user: "{{ vault_shipping_user }}"
-# shipping_db_password: "{{ vault_shipping_password }}"
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
-
+domain_name: rajdaws92s.store
 mongodb_host: mongodb-{{ env }}.rajdaws92s.store
 redis_host: redis-{{ env }}.rajdaws92s.store
 mysql_host: mysql-{{ env }}.rajdaws92s.store
 rabbitmq_host: rabbitmq-{{ env }}.rajdaws92s.store
-catalogue_host: catalogue-{{ env }}.rajdaws92s.store
-user_host: user-{{ env }}.rajdaws92s.store
-cart_host: cart-{{ env }}.rajdaws92s.store
-shipping_host: shipping-{{ env }}.rajdaws92s.store
-payment_host: payment-{{ env }}.rajdaws92s.store
+catalogue_host: catalogue.backend-alb-{{ env }}.rajdaws92s.store
+user_host: user.backend-alb-{{ env }}.rajdaws92s.store
+cart_host: cart.backend-alb-{{ env }}.rajdaws92s.store
+shipping_host: shipping.backend-alb-{{ env }}.rajdaws92s.store
+payment_host: payment.backend-alb-{{ env }}.rajdaws92s.store
+# catalogue_host: catalogue-{{ env }}.rajdaws92s.store
+# user_host: user-{{ env }}.rajdaws92s.store
+# cart_host: cart-{{ env }}.rajdaws92s.store
+# shipping_host: shipping-{{ env }}.rajdaws92s.store
+# payment_host: payment-{{ env }}.rajdaws92s.store
